@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff6a&height=170&section=header&text=Kevin%20Mugenyi&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%20andML%20%7C%20Built%20in%20Uganda&descAlignY=60&descSize=16" width="100%"/>
 
 <a href="https://github.com/MrXeskevin">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=00FF6A&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+Kevin+Mugenyi;Cybersecurity+student+at+MUST;Playing+CTFs+and+breaking+things+on+purpose;Building+secure+tech+for+Uganda" alt="typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=00FF6A&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+Kevin+Mugenyi;CompSci+student+at+MUST;Playing+CTFs+and+breaking+things+on+purpose;Building+secure+tech+for+Uganda" alt="typing intro"/>
 </a>
 
 <br/>
@@ -64,7 +64,7 @@
 
 ---
 
-##  Hall of Flags
+##  Hall of Fame?
 
 ```text
 ┌──(kevin ㉿ mugenyi)-[~/ctf]
