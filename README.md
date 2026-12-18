@@ -17,7 +17,7 @@
 
 ---
 
-## 🖥️ Terminal
+## Terminal
 
 ```text
 ┌──(kevin ㉿ mugenyi)-[~]
@@ -113,7 +113,7 @@ University of Michigan<br/>
 
 ---
 
-## 💼 Experience
+##  Experience
 
 ```text
 ┌──(kevin㉿mugenyi)-[~/experience]
@@ -126,7 +126,7 @@ University of Michigan<br/>
 
 ---
 
-## 🚀 Missions
+##  Missions
 
 ```text
 ┌──(kevin㉿mugenyi)-[~/projects]
