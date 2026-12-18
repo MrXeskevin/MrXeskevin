@@ -3,7 +3,7 @@
 # Kevin Mugenyi
 <div align="center">
 
-# Kevin Mugenyi
+
 
 **Computer Science Student | AI/ML • Cybersecurity • Accessibility Tech**
 
